@@ -3,8 +3,8 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Elias Monroe — Author",
-  description: "Stories and ideas for a more thoughtful tomorrow.",
+  title: "Rishi Singh — RAZY | Websites, Apps & UI/UX",
+  description: "Rishi Singh from Ranchi, building RAZY — premium websites, apps and UI/UX design, starting at ₹5,999. DM BUILD @razyofficiall.",
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
