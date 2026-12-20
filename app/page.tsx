@@ -71,7 +71,7 @@ export default function Page() {
         description:
           "I'm Rishi Singh from Ranchi, building RAZY — premium websites, apps and UI/UX design for businesses, starting at ₹5,999 (final price by features). Free demo first: DM \"BUILD\" @razyofficiall.",
       }}
-      portrait={{ src: "/portrait.webp", width: 1008, height: 1285, alt: "Rishi Singh — RAZY" }}
+      portrait={{ src: "/portrait.webp", width: 756, height: 964, alt: "Rishi Singh — RAZY" }}
       books={SERVICES}
       bookCard={{ href: "https://razy.isroot.in", open: "Open", close: "Close and show the next service", folio: "1" }}
       letter={{
